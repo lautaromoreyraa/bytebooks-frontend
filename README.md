@@ -64,11 +64,11 @@ Routes: `/`, `/libros/:id`, `/login`, `/register`, `/favoritos`, `/usuarios/:id`
 
 ## Getting started
 
-**Prerequisites:** Node 20+ and the API running locally (see [bytebooks-api](https://github.com/lautaromoreyraa/bytebooks-api)).
+**Prerequisites:** Node 20+, pnpm (the version pinned in `packageManager`) and the API running locally (see [bytebooks-api](https://github.com/lautaromoreyraa/bytebooks-api)).
 
 ```bash
-npm install
-npm run dev          # http://localhost:5173
+pnpm install
+pnpm dev          # http://localhost:5173
 ```
 
 | Variable | Purpose |
@@ -81,9 +81,9 @@ npm run dev          # http://localhost:5173
 ### Quality checks
 
 ```bash
-npm test             # Vitest: API layer, helpers, components and pages
-npm run lint
-npm run build        # type-check + production build
+pnpm test         # Vitest: API layer, helpers, components and pages
+pnpm lint
+pnpm build        # type-check + production build
 ```
 
 ## Deployment
